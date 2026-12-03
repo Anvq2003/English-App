@@ -1,5 +1,6 @@
 import { useRef, useState } from 'react'
 import { Icon } from './components/Icon/Icon.tsx'
+import { Scratchpad } from './components/Scratchpad/Scratchpad.tsx'
 import { games } from './games/registry.ts'
 import { Home } from './pages/Home/Home.tsx'
 import { Manage } from './pages/Manage/Manage.tsx'
@@ -51,6 +52,7 @@ export default function App() {
         </main>
         <footer className="app__footer"><span>Chậm mà chắc. Mỗi ngày một chút.</span><span>Made for your own pace <Icon name="leaf" size={14} /></span></footer>
       </div>
+      <Scratchpad />
     </div>
   )
 }
